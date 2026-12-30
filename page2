@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b20">
+  <title>Our Beautiful Memories ❤️</title>
+  <link rel="stylesheet" href="page2.css">
+</head>
+<body>
+  <div class="stars"></div>
+  <main class="memory-page">
+    <p class="eyebrow">✦ A JOURNEY THROUGH OUR MEMORIES ✦</p>
+    <h1>Our Beautiful <span>Memories</span></h1>
+    <p class="subtitle">Every picture holds a little piece of us. ❤️</p>
+
+    <section class="photo-stage" aria-live="polite">
+      <div class="photo-card" id="photoCard">
+        <div class="photo-frame">
+          <img id="memoryPhoto" src="images/photo1.jpg" alt="Our memory">
+        </div>
+        <p class="photo-caption" id="photoCaption">A little moment, a forever memory. ❤️</p>
+        <p class="photo-counter" id="photoCounter">01 / 08</p>
+      </div>
+    </section>
+
+    <div class="controls">
+      <button id="nextButton" class="next-button">NEXT MEMORY <span>→</span></button>
+    </div>
+    <p class="hint" id="hint">A new memory will appear in a moment...</p>
+
+    <section class="ending hidden" id="ending">
+      <h2>And there are still<br><span>so many memories to make...</span></h2>
+      <p>Thank you for being a part of my story. Here's to more little moments together. ❤️</p>
+      <a href="page3.html" class="next-button link-button">READ MY LETTER 💌</a>
+    </section>
+    <a class="back-link" href="index.html">← Back to New Year</a>
+  </main>
+  <script src="page2.js"></script>
+</body>
+</html>
