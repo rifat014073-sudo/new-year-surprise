@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b20">
+  <title>A Letter For You 💌</title>
+  <link rel="stylesheet" href="page3.css">
+</head>
+<body>
+  <div class="stars"></div>
+  <main class="letter-wrap">
+    <p class="eyebrow">✦ JUST A FEW WORDS FROM MY HEART ✦</p>
+    <article class="letter">
+      <div class="heart">♡</div>
+      <h1>To My Favourite Person</h1>
+      <p class="hello">Happy New Year, my love. ❤️</p>
+      <p>As a new year begins, I just want you to know how special you are to me. Thank you for being part of my days, my thoughts, and so many of my favourite memories.</p>
+      <p>I don't know what every day of this new year will bring, but I hope it brings us more laughter, more beautiful memories, more little adventures, and countless reasons to smile.</p>
+      <p>Whatever this year holds, I hope you never forget how much you mean to me. If I could choose again, I'd still choose you.</p>
+      <p class="signoff">With all my love,<br><strong>Your person ❤️</strong></p>
+    </article>
+    <a href="page2.html" class="back">← Back to our memories</a>
+  </main>
+</body>
+</html>
